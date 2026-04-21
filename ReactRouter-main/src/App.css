@@ -1,0 +1,108 @@
+/* GENERAL PAGE STYLING */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* MAIN APP TITLE */
+h1 {
+  margin-top: 20px;
+  color: #222;
+}
+
+/* MOVIE LIST GRID */
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+  width: 220px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  text-decoration: none;
+}
+
+/* MOVIE CARD HOVER EFFECT */
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+/* MOVIE POSTER */
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* MOVIE TITLE */
+.movie-card h3 {
+  margin: 10px;
+  font-size: 18px;
+  color: #222;
+}
+
+/* MOVIE RATING */
+.movie-card p {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+/* FILTER SECTION */
+input {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+/* ADD MOVIE FORM */
+.add-movie {
+  margin: 20px auto;
+  padding: 20px;
+  width: 350px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+}
+
+/* ADD MOVIE INPUT FIELDS */
+.add-movie input {
+  width: 90%;
+  display: block;
+  margin: 10px auto;
+}
+
+/* BUTTON STYLE */
+button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #ff4c4c;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+  background-color: #e63939;
+}
+
+/* MOVIE DESCRIPTION PAGE */
+iframe {
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
